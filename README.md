@@ -73,7 +73,7 @@ To avoid errors, ensure your input files match these formats:
 **mosdepth**: Standard regions.dist.txt output from mosdepth.
 **FastQC Images**: PNG files placed in a directory; filenames should correspond to sample IDs.
 
-## Output Report
+### Output Report
 The generated `report.html` includes:
 
 **Summary Dashboard**: Quick view of PASS/BORDERLINE/FAIL status.
@@ -83,7 +83,7 @@ The generated `report.html` includes:
 **FastQC Integration**: Embedded sequence quality plots.
 **Metric Explanations**: Tooltips and notes explaining each metric's significance.
 
-## Custom Thresholds
+### Custom Thresholds
 You can override default thresholds by providing a JSON file:
 
 ```json
@@ -100,7 +100,7 @@ Usage:
 exomeqc --picard ... --mosdepth ... --output report.html --thresholds custom_thresholds.json
 ```
 
-### Contributing
+## Contributing
 Contributions are welcome! To contribute:
 
 1. Fork the repository.
@@ -109,10 +109,10 @@ Contributions are welcome! To contribute:
 4. Push to the branch (git push origin feature/amazing-feature).
 5. Open a Pull Request.
 
-### License
+## License
 This project is licensed under the MIT License — see the `LICENSE`  file for details.
 
-### Acknowledgments
+## Acknowledgments
 This tool builds upon widely used open-source bioinformatics utilities:
 
 Picard (Broad Institute)
