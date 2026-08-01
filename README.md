@@ -69,19 +69,19 @@ exomeqc \
 ### Input File Formats
 To avoid errors, ensure your input files match these formats:
 
-**Picard**: Two-column TSV (METRIC tab VALUE). Only lines with recognized metrics are parsed.
-**mosdepth**: Standard regions.dist.txt output from mosdepth.
-**FastQC Images**: PNG files placed in a directory; filenames should correspond to sample IDs.
+- **Picard**: Two-column TSV (METRIC tab VALUE). Only lines with recognized metrics are parsed.
+- **mosdepth**: Standard regions.dist.txt output from mosdepth.
+- **FastQC Images**: PNG files placed in a directory; filenames should correspond to sample IDs.
 
 ### Output Report
 The generated `report.html` includes:
 
-**Summary Dashboard**: Quick view of PASS/BORDERLINE/FAIL status.
-**Coverage Metrics**: Mean/median coverage, % bases ≥ 20×, fold enrichment, off-target rate.
-**Chromosome Distribution**: Coverage depth per chromosome.
-**Contamination Check**: Estimated contamination levels (if provided).
-**FastQC Integration**: Embedded sequence quality plots.
-**Metric Explanations**: Tooltips and notes explaining each metric's significance.
+- **Summary Dashboard**: Quick view of PASS/BORDERLINE/FAIL status.
+- **Coverage Metrics**: Mean/median coverage, % bases ≥ 20×, fold enrichment, off-target rate.
+- **Chromosome Distribution**: Coverage depth per chromosome.
+- **Contamination Check**: Estimated contamination levels (if provided).
+- **FastQC Integration**: Embedded sequence quality plots.
+- **Metric Explanations**: Tooltips and notes explaining each metric's significance.
 
 ### Custom Thresholds
 You can override default thresholds by providing a JSON file:
@@ -115,9 +115,9 @@ This project is licensed under the MIT License — see the `LICENSE`  file for d
 ## Acknowledgments
 This tool builds upon widely used open-source bioinformatics utilities:
 
-Picard (Broad Institute)
-mosdepth (Benedict Paten Lab)
-FastQC (Andrew Martin, Babraham Bioinformatics)
+- Picard (Broad Institute)
+- mosdepth (Benedict Paten Lab)
+- FastQC (Andrew Martin, Babraham Bioinformatics)
 
 *ExomeQC is intended for research use only and not for clinical diagnosis.*
 
